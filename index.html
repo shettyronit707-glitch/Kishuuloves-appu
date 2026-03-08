@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Women's Day ❤️</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(145deg, #f8e1e9 0%, #fad0c4 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .container {
+            max-width: 600px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border-radius: 40px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+            overflow: hidden;
+            padding: 30px 20px;
+            border: 2px solid rgba(255, 255, 255, 0.5);
+        }
+        .slide {
+            text-align: center;
+            transition: opacity 0.5s ease;
+        }
+        .slide h1 {
+            font-size: 2.5rem;
+            color: #b13e6b;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(255,255,255,0.5);
+        }
+        .slide p {
+            font-size: 1.8rem;
+            color: #7c3a5d;
+            margin: 30px 0;
+            line-height: 1.4;
+            font-weight: 500;
+        }
+        .slide .heart {
+            font-size: 4rem;
+            display: block;
+            margin: 20px 0;
+            animation: pulse 1.5s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+        .btn {
+            background: #ff8a9f;
+            border: none;
+            color: white;
+            font-size: 1.3rem;
+            padding: 15px 40px;
+            border-radius: 60px;
+            cursor: pointer;
+            box-shadow: 0 8px 15px rgba(255, 105, 135, 0.3);
+            transition: all 0.3s;
+            font-weight: 600;
+            letter-spacing: 1px;
+            margin-top: 20px;
+            border: 2px solid white;
+        }
+        .btn:hover {
+            background: #ff6f8a;
+            transform: translateY(-3px);
+            box-shadow: 0 15px 20px rgba(255, 105, 135, 0.4);
+        }
+        .btn:active {
+            transform: translateY(0);
+        }
+        .hidden {
+            display: none;
+        }
+        .flower {
+            font-size: 2rem;
+            margin: 10px;
+            display: inline-block;
+            animation: spin 8s infinite linear;
+        }
+        @keyframes spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        .footer {
+            margin-top: 30px;
+            color: #9b4b6e;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Slide 1 -->
+        <div id="slide1" class="slide">
+            <div class="flower">🌸🌼🌸</div>
+            <h1>✨ Happy Women's Day ✨</h1>
+            <p>To the most amazing person,</p>
+            <p><strong>Appu</strong></p>
+            <div class="heart">❤️</div>
+            <p>I love you 💕</p>
+            <button class="btn" onclick="nextSlide()">Next ➡️</button>
+        </div>
+
+        <!-- Slide 2 (initially hidden) -->
+        <div id="slide2" class="slide hidden">
+            <div class="flower">🌷🌺🌷</div>
+            <h1>💌 A little note 💌</h1>
+            <p>I'm sorry for anything that ever happened.</p>
+            <p>You mean the world to me.</p>
+            <div style="font-size: 3rem; margin: 20px 0;">🥺💖</div>
+            <p>Forever yours,</p>
+            <p style="font-size: 2rem; color:#b13e6b;">Your admirer</p>
+            <button class="btn" onclick="prevSlide()">⬅️ Back</button>
+        </div>
+        <div class="footer">made with love for you ❤️</div>
+    </div>
+
+    <script>
+        function nextSlide() {
+            document.getElementById('slide1').classList.add('hidden');
+            document.getElementById('slide2').classList.remove('hidden');
+        }
+        function prevSlide() {
+            document.getElementById('slide2').classList.add('hidden');
+            document.getElementById('slide1').classList.remove('hidden');
+        }
+    </script>
+</body>
+</html>
